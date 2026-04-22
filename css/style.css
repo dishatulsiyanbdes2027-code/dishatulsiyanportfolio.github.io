@@ -1,0 +1,57 @@
+body {
+  font-family: "Arial", sans-serif;
+}
+
+h1 span {
+  color: #ff5733; /* Customize the accent color */
+}
+
+.btn-primary {
+  background-color: #ff5733;
+  border: none;
+}
+.nav-link.active {
+  color: #ff5722;
+  font-weight: bold;
+}
+
+.card {
+  transition: transform 0.3s;
+  cursor: pointer; /* ← add this line */
+}
+
+.card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+  font-size: 0.9rem;
+}
+.hero-image {
+  width: 400px; /* Adjust as needed for size */
+  height: auto; /* Maintain aspect ratio */
+  object-fit: cover; /* Ensures image scaling fits well */
+  position: relative;
+  top: 47px; /* Adjust to position the image touching the line */
+}
+
+/* Add this if you want the image to align with the edge of the hero section */
+.hero-section {
+  display: flex;
+  align-items: center;
+}
+.modal-body h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.4rem;
+  color: #222;
+}
+.modal-body img {
+  max-width: 90%;
+  border-radius: 12px;
+  display: block;
+  margin: 0 auto 30px auto;
+}
